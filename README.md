@@ -57,22 +57,7 @@ Explicitly invoke the skill for the stage you need. No mode is automatically act
 
 Present a final plan before implementation. Explicitly invoking `project-execute` approves that plan by default unless you reject it or request changes; execution then follows the agreed scope and reports verification results.
 
-<p align="center">
-  <img src="assets/project-plan.png" alt="Project plan presented for approval" width="900">
-</p>
-<p align="center"><em>Plan the work and confirm its scope before implementation.</em></p>
-
-<p align="center">
-  <img src="assets/project-execute.png" alt="Project execution and verification summary" width="900">
-</p>
-<p align="center"><em>Execute the approved plan and report completed work and test results.</em></p>
-
 After confirming a step, set `YOLO_MODE=On` to continue through the remaining approved steps without intermediate confirmations. Execute still verifies each step and records its results.
-
-<p align="center">
-  <img src="assets/yolo-mode-on.png" alt="Example of setting YOLO_MODE=On during project execution" width="900">
-</p>
-<p align="center"><em>Use YOLO_MODE=On to continue the approved checklist without pausing between steps.</em></p>
 
 ## Installation
 

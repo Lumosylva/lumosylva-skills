@@ -57,22 +57,7 @@ Lumosylva Skills 將調研、方案探索、規劃、執行與審查分為不同
 
 實作前先呈現最終計畫。使用者明確呼叫 `project-execute` 時，預設視為核准該計畫，除非使用者拒絕或要求修改；接著依約定範圍執行並回報驗證結果。
 
-<p align="center">
-  <img src="assets/project-plan.png" alt="等待使用者核准的專案計畫" width="900">
-</p>
-<p align="center"><em>先規劃工作並確認實作範圍。</em></p>
-
-<p align="center">
-  <img src="assets/project-execute.png" alt="專案執行與驗證結果摘要" width="900">
-</p>
-<p align="center"><em>執行已核准計畫，並回報完成內容與測試結果。</em></p>
-
 確認某個步驟後，可設定 `YOLO_MODE=On`，讓 Execute 連續完成已核准計畫中的其餘步驟，不再逐步暫停確認。Execute 仍會驗證每個步驟並記錄結果。
-
-<p align="center">
-  <img src="assets/yolo-mode-on.png" alt="專案執行時設定 YOLO_MODE=On 的範例" width="900">
-</p>
-<p align="center"><em>使用 YOLO_MODE=On 連續執行已核准清單，不必在步驟間暫停。</em></p>
 
 ## 安裝
 

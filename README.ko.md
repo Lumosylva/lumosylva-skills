@@ -57,22 +57,7 @@ Lumosylva Skills는 조사, 아이디어 탐색, 계획, 구현, 검토를 별�
 
 구현 전에 최종 계획을 제시합니다. 사용자가 `project-execute`를 명시적으로 호출하면 기본적으로 해당 계획을 승인한 것으로 간주합니다. 단, 사용자가 거부하거나 수정을 요청한 경우는 예외입니다. 이후 합의된 범위에서 실행하고 검증 결과를 보고합니다.
 
-<p align="center">
-  <img src="assets/project-plan.png" alt="사용자 승인을 기다리는 프로젝트 계획" width="900">
-</p>
-<p align="center"><em>작업을 계획하고 구현 범위를 확인합니다.</em></p>
-
-<p align="center">
-  <img src="assets/project-execute.png" alt="프로젝트 실행 및 검증 결과 요약" width="900">
-</p>
-<p align="center"><em>승인된 계획을 실행하고 완료 내용과 테스트 결과를 보고합니다.</em></p>
-
 한 단계를 확인한 뒤 `YOLO_MODE=On`을 설정하면 승인된 계획의 남은 단계를 중간 확인 없이 계속 진행합니다. 각 단계의 검증과 결과 기록은 계속 수행합니다.
-
-<p align="center">
-  <img src="assets/yolo-mode-on.png" alt="실행 중 YOLO_MODE=On을 설정하는 예시" width="900">
-</p>
-<p align="center"><em>YOLO_MODE=On으로 승인된 체크리스트를 중간에 멈추지 않고 진행합니다.</em></p>
 
 ## 설치
 

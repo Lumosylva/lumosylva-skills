@@ -57,22 +57,7 @@ Lumosylva Skills は調査、アイデア検討、計画、実装、レビュー
 
 実装前に最終計画を提示します。ユーザーが `project-execute` を明示的に呼び出すと、拒否や修正依頼がない限り、その計画を承認したものとして扱います。その後、合意範囲に沿って実行し、検証結果を報告します。
 
-<p align="center">
-  <img src="assets/project-plan.png" alt="ユーザー確認待ちのプロジェクト計画" width="900">
-</p>
-<p align="center"><em>作業を計画し、実装範囲を確認します。</em></p>
-
-<p align="center">
-  <img src="assets/project-execute.png" alt="プロジェクトの実行と検証結果" width="900">
-</p>
-<p align="center"><em>承認済み計画を実行し、完了内容とテスト結果を報告します。</em></p>
-
 ステップを確認した後、`YOLO_MODE=On` を指定すると、承認済み計画の残りのステップを途中確認なしで続けて実行できます。各ステップの検証と結果の記録は引き続き行います。
-
-<p align="center">
-  <img src="assets/yolo-mode-on.png" alt="実行中に YOLO_MODE=On を指定する例" width="900">
-</p>
-<p align="center"><em>YOLO_MODE=On で承認済みチェックリストを中断せずに進めます。</em></p>
 
 ## インストール
 
