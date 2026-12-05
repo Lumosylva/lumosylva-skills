@@ -55,7 +55,7 @@ Explicitly invoke the skill for the stage you need. No mode is automatically act
 
 ## Usage Examples
 
-The plan is presented for approval before implementation. After approval, execute follows the agreed scope and reports verification results.
+Present a final plan before implementation. Explicitly invoking `project-execute` approves that plan by default unless you reject it or request changes; execution then follows the agreed scope and reports verification results.
 
 <p align="center">
   <img src="assets/project-plan.png" alt="Project plan presented for approval" width="900">
@@ -98,7 +98,7 @@ When a final plan has been presented, explicitly requesting `project-execute` ap
 
 ### Execute Task Records
 
-Execute uses the current directory's Git worktree root for `.tasks/`. Outside a Git worktree, it uses a single project/workspace root supplied by the client; if several roots are ambiguous, it asks you to choose. If no root is available, it uses the current directory. It creates `.tasks/` if needed and saves the plan, checklist, applicable interface and data conventions, verification items, and progress in a `YYYY-MM-DD_plan-xxx.md` file. It creates files exclusively without overwriting; if a name is taken, it retries with another suffix. If exclusive creation is unavailable, it stops and records the blocker.
+Execute chooses the task-record root in this order: a project path you specified; the current directory's Git worktree root; a single project/workspace root supplied by the client; then the current directory. If several client roots remain ambiguous, it asks you to choose. It creates `.tasks/` if needed and saves the plan, checklist, applicable interface and data conventions, verification items, and progress in a `YYYY-MM-DD_plan-xxx.md` file. It creates files exclusively without overwriting; if a name is taken, it retries with another suffix. If exclusive creation is unavailable, it stops and reports the blocker in its response.
 
 ### Step Confirmations
 
